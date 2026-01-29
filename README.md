@@ -1,0 +1,2 @@
+# UAS_23.11.5389_Samuel-Jari-Hartako_BIG-DATA-PREDICTIVE-ANALYTICS-LANJUT
+Nama : Samuel JAri HArtako Nim  : 23.11.5389 Kelas: 23IF08
